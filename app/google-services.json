@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "348688367913",
+    "firebase_url": "https://finaltask-c61b2-default-rtdb.firebaseio.com",
+    "project_id": "finaltask-c61b2",
+    "storage_bucket": "finaltask-c61b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348688367913:android:9f60e425afc91a24edf738",
+        "android_client_info": {
+          "package_name": "com.example.finaltask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkBqbznrTiQyzuPX0QLpHoDXYYJ9XEPIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
